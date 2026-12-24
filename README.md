@@ -1,6 +1,6 @@
 # WonderSphere Kitchen — Free 3D Blender Assets
 
-Free, reusable semi-realistic 3D kitchen props built in **Blender** (Cycles + AgX) by [**@wonderspherehq**](https://www.instagram.com/wonderspherehq/).
+Free, reusable semi-realistic 3D kitchen props built in **Blender** (Cycles + AgX) by **WonderSphere HQ** ([Instagram `@wonderspherehq`](https://www.instagram.com/wonderspherehq/) · [YouTube `@wonderspherehq3d`](https://www.youtube.com/@wonderspherehq3d)).
 
 Every asset is licensed under [**CC BY 4.0**](LICENSE) — free to use, modify, and share in personal or commercial projects as long as you credit **`@wonderspherehq`**.
 
