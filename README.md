@@ -11,6 +11,7 @@ Every asset is licensed under [**CC BY 4.0**](LICENSE) — free to use, modify, 
 | 1 | Tomato | Vegetables | [vegetables/tomato.blend](vegetables/tomato.blend) | CC BY 4.0 |
 | 2 | Capsicum | Vegetables | [vegetables/capsicum.blend](vegetables/capsicum.blend) | CC BY 4.0 |
 | 3 | Carrot | Vegetables | [vegetables/carrot.blend](vegetables/carrot.blend) | CC BY 4.0 |
+| 4 | Brinjal | Vegetables | [vegetables/brinjal.blend](vegetables/brinjal.blend) | CC BY 4.0 |
 
 ## How to Download
 
@@ -18,6 +19,7 @@ Click any `.blend` file above, then click **Download raw file** (or use the dire
 - **Tomato (`tomato.blend`):** `https://github.com/great-white/wondersphere-assets/raw/main/vegetables/tomato.blend`
 - **Capsicum (`capsicum.blend`):** `https://github.com/great-white/wondersphere-assets/raw/main/vegetables/capsicum.blend`
 - **Carrot (`carrot.blend`):** `https://github.com/great-white/wondersphere-assets/raw/main/vegetables/carrot.blend`
+- **Brinjal (`brinjal.blend`):** `https://github.com/great-white/wondersphere-assets/raw/main/vegetables/brinjal.blend`
 
 ## Credit
 
